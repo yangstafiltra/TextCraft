@@ -1,0 +1,13 @@
+/target
+/tmp
+/qa-output
+*.ecproj
+*.png
+!docs/assets/*.png
+!text-motion/preview/frames/**/*.png
+!text-motion/preview/gif/**/*.gif
+.DS_Store
+
+__pycache__/
+*.pyc
+.opencode/memory/
