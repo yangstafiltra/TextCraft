@@ -6,6 +6,7 @@
 **可编辑的 EffectCraft 文字动画预设**
 
 `141 presets` · `3 categories` · `8 themes` · `24 curves` · `Apache-2.0`
+<img width="1254" height="1254" alt="9d049cad818a4d0e0feff96598d34a62" src="https://github.com/user-attachments/assets/e8426699-da82-4f03-921f-57b69cbbaa3b" />
 
 [English](#english) · [中文](#中文)
 
