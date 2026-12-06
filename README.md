@@ -1,7 +1,4 @@
 
-
-https://github.com/user-attachments/assets/0b8f210a-d85e-4fc6-a59c-b9ec3a425477
-
 <div align="center">
 
 # TextCraft
