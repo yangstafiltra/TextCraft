@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0b8f210a-d85e-4fc6-a59c-b9ec3a425477
+
 <div align="center">
 
 # TextCraft
@@ -129,6 +133,10 @@ Requirements: Python 3.10+ for the build tools, Node.js for the smoke test, and 
 - Code and presets: **Apache-2.0**, copyright **BlockEffect contributors**.
 - Bundled **Instrument Serif** is licensed under the **SIL Open Font License 1.1**; the license travels with the font in `assets/fonts/OFL.txt`.
 - The presets are original declarative programs; no third-party preset, project file, preview asset or panel code is included.
+
+
+https://github.com/user-attachments/assets/4c9ff38f-9067-4e5b-a9a0-97db62495ff9
+
 
 ---
 
